@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <meta http-equiv="refresh" content="0; url=https://nc7yzpbjqt2lt4-8080.proxy.runpod.net/">
+  <!-- To change where the link goes, edit ONLY the address on the next line. -->
+  <meta id="target" http-equiv="refresh" content="0; url=https://nc7yzpbjqt2lt4-8080.proxy.runpod.net/">
   <title>دليل</title>
   <style>
     body { font-family: system-ui, "Segoe UI", Tahoma, sans-serif; display: grid; place-items: center;
@@ -16,8 +17,12 @@
   <main>
     <h1>دليل</h1>
     <p>جارٍ فتح المنصة…</p>
-    <p>إن لم تُفتح تلقائيًا: <a href="https://nc7yzpbjqt2lt4-8080.proxy.runpod.net/">اضغط هنا</a></p>
+    <p>إن لم تُفتح تلقائيًا: <a id="link" href="#">اضغط هنا</a></p>
   </main>
-  <script>location.replace("https://nc7yzpbjqt2lt4-8080.proxy.runpod.net/");</script>
+  <script>
+    var url = document.getElementById("target").content.split("url=")[1];
+    document.getElementById("link").href = url;
+    location.replace(url);
+  </script>
 </body>
 </html>
